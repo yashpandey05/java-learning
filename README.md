@@ -18,6 +18,12 @@ of learning Java and backend engineering.
 | LargestNumber | Conditional statements |
 | Calculator | Switch statements and input validation |
 | GradeCalculator | Student grade calculation and validation |
+| SumOfDigits | While loops and arithmetic |
+| ReverseNumber | Digit extraction and reversal |
+| PrimeChecker | Loops and algorithm optimization |
+| MethodCalculator | Static methods and return values |
+| NumberAnalyzer | Method reusability and modular programming |
+| ArrayStatistics | Arrays, traversal and input validation |
 
 ## How to Run
 
